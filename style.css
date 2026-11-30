@@ -46,6 +46,9 @@ h2 { font-size: 1.45rem; letter-spacing: -.025em; }
 }
 
 .subscribe p:not(.note) { margin: .45rem 0 0; color: var(--muted); }
+.calendar-help { font-size: .9rem; }
+.calendar-help summary { font-weight: 650; cursor: pointer; }
+.calendar-help p { line-height: 1.5; }
 .actions, .feed, .route-heading, footer { display: flex; flex-wrap: wrap; gap: .55rem; }
 .actions { align-items: center; }
 .feed { align-items: stretch; }

@@ -6,7 +6,7 @@ Giro d’Italia lần thứ 110 diễn ra từ **08 đến 30/05/2027**, xuất 
 
 - [Xem lịch và lọc chặng](https://bidikid77-hub.github.io/giroditalia2027/)
 - [Địa chỉ HTTPS của lịch ICS](https://bidikid77-hub.github.io/giroditalia2027/giro-d-italia-2027.ics)
-- Trên iPhone hoặc Mac, chọn **Mở Apple Calendar** trên trang hoặc đăng ký bằng địa chỉ WebCal dưới đây.
+- Chọn **Mở Apple Calendar** trên trang để đăng ký. Bạn cũng có thể sao chép địa chỉ HTTPS vào mục **Thêm lịch đăng ký** trên iPhone/iPad hoặc **File → New Calendar Subscription** trên Mac. [Hướng dẫn của Apple](https://support.apple.com/en-la/102301)
 
 ```text
 webcal://bidikid77-hub.github.io/giroditalia2027/giro-d-italia-2027.ics
