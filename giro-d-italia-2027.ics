@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bidikid77-hub//Giro d’Italia 2027//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Giro d’Italia 2027
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VEVENT
+UID:giro2027-stage-1@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:GIRO2027 · 🌄 Chặng 1 · Trieste → Trieste
+DESCRIPTION:Ngày: 08/05/2027\nXuất phát: Trieste\nVề đích: Trieste\
+ nCự ly: 172 km\nLoại chặng: Đường đồi\nĐộ khó: 3/5\nTổn
+ g độ cao leo: 2.400 m\nNguồn Giro: https://www.giroditalia.it/en/the-
+ route/#tappa-1\nẢnh bình đồ: https://static2.giroditalia.it/wp-conte
+ nt/uploads/2026/10/WABCMry2YxsSXwnGAw0a_021126-023358.jpg?v=20261102143358
+URL:https://www.giroditalia.it/en/the-route/#tappa-1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-2@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:GIRO2027 · 🌄 Chặng 2 · Ljubljana → Koper
+DESCRIPTION:Ngày: 09/05/2027\nXuất phát: Ljubljana\nVề đích: Koper\
+ nCự ly: 166 km\nLoại chặng: Đường đồi\nĐộ khó: 3/5\nTổn
+ g độ cao leo: 2.200 m\nNguồn Giro: https://www.giroditalia.it/en/the-
+ route/#tappa-2\nẢnh bình đồ: https://static2.giroditalia.it/wp-conte
+ nt/uploads/2026/10/Kr2KrSGZIZvEt44XRNpW_021126-023856.jpg?v=20261102143856
+URL:https://www.giroditalia.it/en/the-route/#tappa-2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-3@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:GIRO2027 · 🌄 Chặng 3 · Cervignano del Friuli → Possagno
+DESCRIPTION:Ngày: 10/05/2027\nXuất phát: Cervignano del Friuli\nVề đ
+ ích: Possagno\nCự ly: 163 km\nLoại chặng: Đường đồi\nĐộ k
+ hó: 3/5\nTổng độ cao leo: 1.450 m\nNguồn Giro: https://www.girodit
+ alia.it/en/the-route/#tappa-3\nẢnh bình đồ: https://static2.girodita
+ lia.it/wp-content/uploads/2026/10/LMuXYHgbvVRY7IxuX2Vz_021126-024254.jpg?v
+ =20261102144254
+URL:https://www.giroditalia.it/en/the-route/#tappa-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-4@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:GIRO2027 · 🚴 Chặng 4 · Argenta → Misano Adriatico (Autodro
+ mo Marco Simoncelli)
+DESCRIPTION:Ngày: 11/05/2027\nXuất phát: Argenta\nVề đích: Misano A
+ driatico (Autodromo Marco Simoncelli)\nCự ly: 151 km\nLoại chặng: Đ
+ ường bằng\nĐộ khó: 1/5\nNguồn Giro: https://www.giroditalia.it/
+ en/the-route/#tappa-4\nẢnh bình đồ: https://static2.giroditalia.it/w
+ p-content/uploads/2026/10/9iOB6j13BNSq679mvmTS_021126-024623.jpg?v=2026110
+ 2144623
+URL:https://www.giroditalia.it/en/the-route/#tappa-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-5@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:GIRO2027 · 🌄 Chặng 5 · Filottrano → Sarnano-Sassotetto
+DESCRIPTION:Ngày: 12/05/2027\nXuất phát: Filottrano\nVề đích: Sarna
+ no-Sassotetto\nCự ly: 139 km\nLoại chặng: Đường đồi\nĐộ kh
+ ó: 3/5\nTổng độ cao leo: 3.300 m\nNguồn Giro: https://www.girodita
+ lia.it/en/the-route/#tappa-5\nẢnh bình đồ: https://static2.girodital
+ ia.it/wp-content/uploads/2026/10/Hm0HBlJ7ubjpP6kkun4X_021126-024940.jpg?v=
+ 20261102144940
+URL:https://www.giroditalia.it/en/the-route/#tappa-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-6@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:GIRO2027 · 🌄 Chặng 6 · Alba Adriatica → Lanciano
+DESCRIPTION:Ngày: 13/05/2027\nXuất phát: Alba Adriatica\nVề đích: L
+ anciano\nCự ly: 148 km\nLoại chặng: Đường đồi\nĐộ khó: 3/
+ 5\nNguồn Giro: https://www.giroditalia.it/en/the-route/#tappa-6\nẢnh b
+ ình đồ: https://static2.giroditalia.it/wp-content/uploads/2026/10/D3Zm
+ e0u02Jq0XBACAo80_021126-025514.jpg?v=20261102145514
+URL:https://www.giroditalia.it/en/the-route/#tappa-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-7@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:GIRO2027 · ⏱️ Chặng 7 · Sulmona → Campo di Giove
+DESCRIPTION:Ngày: 14/05/2027\nXuất phát: Sulmona\nVề đích: Campo di
+  Giove\nCự ly: 19\,6 km\nLoại chặng: Tính giờ cá nhân\nĐộ kh
+ ó: 4/5\nNguồn Giro: https://www.giroditalia.it/en/the-route/#tappa-7\n
+ Ảnh bình đồ: https://static2.giroditalia.it/wp-content/uploads/2026/
+ 10/vlmkL0GHolmSa3zrgRwr_021126-030035.jpg?v=20261102150035
+URL:https://www.giroditalia.it/en/the-route/#tappa-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-8@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:GIRO2027 · 🚴 Chặng 8 · Trasacco → Napoli
+DESCRIPTION:Ngày: 15/05/2027\nXuất phát: Trasacco\nVề đích: Napoli\
+ nCự ly: 219 km\nLoại chặng: Đường bằng\nĐộ khó: 2/5\nNgu
+ ồn Giro: https://www.giroditalia.it/en/the-route/#tappa-8\nẢnh bình 
+ đồ: https://static2.giroditalia.it/wp-content/uploads/2026/11/7lsXZv3Qd
+ K88pvtTorkq_031126-062756.jpg?v=20261103182756
+URL:https://www.giroditalia.it/en/the-route/#tappa-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-9@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:GIRO2027 · ⛰️ Chặng 9 · Itri → Subiaco-Monte Livata
+DESCRIPTION:Ngày: 16/05/2027\nXuất phát: Itri\nVề đích: Subiaco-Mon
+ te Livata\nCự ly: 180 km\nLoại chặng: Leo núi\nĐộ khó: 4/5\nNgu
+ ồn Giro: https://www.giroditalia.it/en/the-route/#tappa-9\nẢnh bình 
+ đồ: https://static2.giroditalia.it/wp-content/uploads/2026/10/lxEEBaOul
+ UxjNBxvooIX_021126-030930.jpg?v=20261102150930
+URL:https://www.giroditalia.it/en/the-route/#tappa-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-rest-1@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:GIRO2027 · Ngày nghỉ 1
+DESCRIPTION:Ngày: 17/05/2027\nNgày nghỉ 1\nNguồn Giro: https://www.gi
+ roditalia.it/en/the-route/
+URL:https://www.giroditalia.it/en/the-route/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-10@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:GIRO2027 · 🌄 Chặng 10 · Palombara Sabina → Norcia
+DESCRIPTION:Ngày: 18/05/2027\nXuất phát: Palombara Sabina\nVề đích:
+  Norcia\nCự ly: 218 km\nLoại chặng: Đường đồi\nĐộ khó: 3/
+ 5\nTổng độ cao leo: 3.600 m\nNguồn Giro: https://www.giroditalia.it
+ /en/the-route/#tappa-10\nẢnh bình đồ: https://static2.giroditalia.it
+ /wp-content/uploads/2026/11/3SqHMg4SabRvzyz3W4xe_061126-103420.png?v=20261
+ 106103420
+URL:https://www.giroditalia.it/en/the-route/#tappa-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-11@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:GIRO2027 · 🚴 Chặng 11 · Gualdo Tadino → Scarperia (Autodro
+ mo del Mugello)
+DESCRIPTION:Ngày: 19/05/2027\nXuất phát: Gualdo Tadino\nVề đích: Sc
+ arperia (Autodromo del Mugello)\nCự ly: 220 km\nLoại chặng: Đườn
+ g bằng\nĐộ khó: 2/5\nNguồn Giro: https://www.giroditalia.it/en/the
+ -route/#tappa-11\nẢnh bình đồ: https://static2.giroditalia.it/wp-con
+ tent/uploads/2026/10/qUW55evzEzWh8UOH2rfX_021126-031653.jpg?v=202611021516
+ 53
+URL:https://www.giroditalia.it/en/the-route/#tappa-11
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-12@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:GIRO2027 · 🌄 Chặng 12 · Montecatini Terme → Zeri (Loc. Pas
+ so due Santi)
+DESCRIPTION:Ngày: 20/05/2027\nXuất phát: Montecatini Terme\nVề đích
+ : Zeri (Loc. Passo due Santi)\nCự ly: 173 km\nLoại chặng: Đường 
+ đồi\nĐộ khó: 3/5\nNguồn Giro: https://www.giroditalia.it/en/the-r
+ oute/#tappa-12\nẢnh bình đồ: https://static2.giroditalia.it/wp-conte
+ nt/uploads/2026/11/wTGHKTAIzEYz7O0QEIlK_161126-082033.jpg?v=20261116082033
+URL:https://www.giroditalia.it/en/the-route/#tappa-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-13@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:GIRO2027 · 🚴 Chặng 13 · Borgo Val di Taro → Reggio Emilia
+DESCRIPTION:Ngày: 21/05/2027\nXuất phát: Borgo Val di Taro\nVề đích
+ : Reggio Emilia\nCự ly: 176 km\nLoại chặng: Đường bằng\nĐộ 
+ khó: 1/5\nNguồn Giro: https://www.giroditalia.it/en/the-route/#tappa-13
+ \nẢnh bình đồ: https://static2.giroditalia.it/wp-content/uploads/202
+ 6/10/d9eSbfETaC0PUSf3lLAn_021126-032546.jpg?v=20261102152546
+URL:https://www.giroditalia.it/en/the-route/#tappa-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-14@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:GIRO2027 · ⛰️ Chặng 14 · Cantù Arena → Piani di Bobbio/V
+ altorta
+DESCRIPTION:Ngày: 22/05/2027\nXuất phát: Cantù Arena\nVề đích: Pia
+ ni di Bobbio/Valtorta\nCự ly: 187 km\nLoại chặng: Leo núi\nĐộ kh
+ ó: 4/5\nTổng độ cao leo: 4.900 m\nNguồn Giro: https://www.girodita
+ lia.it/en/the-route/#tappa-14\nẢnh bình đồ: https://static2.girodita
+ lia.it/wp-content/uploads/2026/10/CtA9a5XohyNukVFv3l0Q_021126-032914.jpg?v
+ =20261102152914
+URL:https://www.giroditalia.it/en/the-route/#tappa-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-15@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:GIRO2027 · ⏱️ Chặng 15 · Monza (Autodromo Nazionale) → Mi
+ lano
+DESCRIPTION:Ngày: 23/05/2027\nXuất phát: Monza (Autodromo Nazionale)\nV
+ ề đích: Milano\nCự ly: 37\,3 km\nLoại chặng: Tính giờ cá nh
+ ân\nĐộ khó: 3/5\nNguồn Giro: https://www.giroditalia.it/en/the-rout
+ e/#tappa-15\nẢnh bình đồ: https://static2.giroditalia.it/wp-content/
+ uploads/2026/10/6L0knJrYXNcnMuuWnBvI_021126-033421.jpg?v=20261102153421
+URL:https://www.giroditalia.it/en/the-route/#tappa-15
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-rest-2@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:GIRO2027 · Ngày nghỉ 2
+DESCRIPTION:Ngày: 24/05/2027\nNgày nghỉ 2\nNguồn Giro: https://www.gi
+ roditalia.it/en/the-route/
+URL:https://www.giroditalia.it/en/the-route/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-16@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:GIRO2027 · ⛰️ Chặng 16 · Sondrio → Aprica
+DESCRIPTION:Ngày: 25/05/2027\nXuất phát: Sondrio\nVề đích: Aprica\n
+ Cự ly: 192 km\nLoại chặng: Leo núi\nĐộ khó: 5/5\nTổng độ c
+ ao leo: 5.700 m\nNguồn Giro: https://www.giroditalia.it/en/the-route/#ta
+ ppa-16\nẢnh bình đồ: https://static2.giroditalia.it/wp-content/uploa
+ ds/2026/10/RsYOkUFYek5EJxn2T3c8_021126-033737.jpg?v=20261102153737
+URL:https://www.giroditalia.it/en/the-route/#tappa-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-17@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:GIRO2027 · 🚴 Chặng 17 · Chiari → Vo'
+DESCRIPTION:Ngày: 26/05/2027\nXuất phát: Chiari\nVề đích: Vo'\nCự
+  ly: 194 km\nLoại chặng: Đường bằng\nĐộ khó: 2/5\nNguồn Gi
+ ro: https://www.giroditalia.it/en/the-route/#tappa-17\nẢnh bình đồ: 
+ https://static2.giroditalia.it/wp-content/uploads/2026/10/72OAshJOZUfilu8N
+ OqwY_021126-034240.jpg?v=20261102154240
+URL:https://www.giroditalia.it/en/the-route/#tappa-17
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-18@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:GIRO2027 · ⛰️ Chặng 18 · Rovereto → Madonna di Campiglio
+DESCRIPTION:Ngày: 27/05/2027\nXuất phát: Rovereto\nVề đích: Madonna
+  di Campiglio\nCự ly: 154 km\nLoại chặng: Leo núi\nĐộ khó: 4/5\
+ nNguồn Giro: https://www.giroditalia.it/en/the-route/#tappa-18\nẢnh b
+ ình đồ: https://static2.giroditalia.it/wp-content/uploads/2026/10/3iIs
+ 2h7sZ4KpnHvSaino_021126-034505.jpg?v=20261102154505
+URL:https://www.giroditalia.it/en/the-route/#tappa-18
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-19@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:GIRO2027 · 🌄 Chặng 19 · Rovereto → Sacile
+DESCRIPTION:Ngày: 28/05/2027\nXuất phát: Rovereto\nVề đích: Sacile\
+ nCự ly: 199 km\nLoại chặng: Đường đồi\nĐộ khó: 2/5\nTổn
+ g độ cao leo: 3.000 m\nNguồn Giro: https://www.giroditalia.it/en/the-
+ route/#tappa-19\nẢnh bình đồ: https://static2.giroditalia.it/wp-cont
+ ent/uploads/2026/10/ZdloefVuzfEsyerW80cE_021126-034828.jpg?v=2026110215482
+ 8
+URL:https://www.giroditalia.it/en/the-route/#tappa-19
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-20@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:GIRO2027 · ⛰️ Chặng 20 · Pordenone → Monte Zoncolan
+DESCRIPTION:Ngày: 29/05/2027\nXuất phát: Pordenone\nVề đích: Monte 
+ Zoncolan\nCự ly: 180 km\nLoại chặng: Leo núi\nĐộ khó: 5/5\nNgu
+ ồn Giro: https://www.giroditalia.it/en/the-route/#tappa-20\nẢnh bình 
+ đồ: https://static2.giroditalia.it/wp-content/uploads/2026/10/cJrh0droB
+ 9vuGBoaTOO1_021126-035112.jpg?v=20261102155112
+URL:https://www.giroditalia.it/en/the-route/#tappa-20
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:giro2027-stage-21@bidikid77-hub.github.io
+DTSTAMP:20261130T041848Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:GIRO2027 · 🚴 Chặng 21 · Roma → Roma
+DESCRIPTION:Ngày: 30/05/2027\nXuất phát: Roma\nVề đích: Roma\nCự 
+ ly: 131 km\nLoại chặng: Đường bằng\nĐộ khó: 1/5\nNguồn Gir
+ o: https://www.giroditalia.it/en/the-route/#tappa-21\nẢnh bình đồ: h
+ ttps://static2.giroditalia.it/wp-content/uploads/2026/10/p6jY73mqf9XAQLlIa
+ PTq_021126-035503.jpg?v=20261102155503
+URL:https://www.giroditalia.it/en/the-route/#tappa-21
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

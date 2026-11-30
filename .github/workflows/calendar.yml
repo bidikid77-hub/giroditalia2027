@@ -1,0 +1,130 @@
+name: Giro d’Italia 2027 Calendar
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '59 16 * 5,6 *'
+    - cron: '31 5 1 * *'
+  workflow_dispatch:
+    inputs:
+      refresh_results:
+        description: Fetch results again for all stages already raced
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: calendar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify calendar matches route data
+        run: python3 generate_ics.py --check
+
+  build:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.mode.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Choose scheduled task
+        id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          REFRESH_RESULTS: ${{ inputs.refresh_results }}
+        run: |
+          case "$EVENT:$CRON" in
+            'schedule:31 5 1 * *')
+              if [[ "$(TZ=Asia/Ho_Chi_Minh date +%F)" < '2027-05-08' ]]; then
+                echo 'keepalive=true' >> "$GITHUB_OUTPUT"
+              fi
+              ;;
+            schedule:*)
+              day="$(TZ=Asia/Ho_Chi_Minh date +%F)"
+              if [[ "$day" > '2027-05-07' && "$day" < '2027-06-06' ]]; then
+                echo 'results=true' >> "$GITHUB_OUTPUT"
+                echo 'publish=true' >> "$GITHUB_OUTPUT"
+              fi
+              ;;
+            *)
+              echo "results=$REFRESH_RESULTS" >> "$GITHUB_OUTPUT"
+              echo 'publish=true' >> "$GITHUB_OUTPUT"
+              ;;
+          esac
+
+      # Public GitHub repositories can lose schedules after 60 inactive days.
+      - name: Keep the results schedule active until May 2027
+        if: steps.mode.outputs.keepalive == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --allow-empty -m 'chore: keep May results schedule active'
+          git push
+
+      - name: Update results and regenerate calendar
+        if: steps.mode.outputs.results == 'true'
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 -m venv "${RUNNER_TEMP}/giro-venv"
+          source "${RUNNER_TEMP}/giro-venv/bin/activate"
+          python3 -m pip install --only-binary=:all: -r requirements.txt
+          if [[ "$EVENT" == 'workflow_dispatch' ]]; then
+            python3 update_results.py --refresh-all
+          else
+            python3 update_results.py
+          fi
+          python3 generate_ics.py
+          git add -- giro-d-italia-2027.json giro-d-italia-2027.ics
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore: update Giro d’Italia 2027 results'
+            git push
+          fi
+
+      - name: Check and stage website files
+        if: steps.mode.outputs.publish == 'true'
+        run: |
+          python3 generate_ics.py --check
+          mkdir -p _site
+          cp index.html app.js style.css giro-d-italia-2027.{ics,json} _site/
+
+      - name: Upload GitHub Pages artifact
+        if: steps.mode.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: pages
+        uses: actions/deploy-pages@v5.0.1
